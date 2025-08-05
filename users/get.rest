@@ -1,0 +1,11 @@
+### Crear un nuevo usuario
+POST http://localhost:3001/api/users
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IlBISUxMSVBBRE1JTiIsImlkIjoiNjg5MTVkYzNjMmZkNzg4MGU2ZGMwZmQ3Iiwicm9sZSI6ImFkbWluIiwiaWF0IjoxNzU0MzU3ODQ1fQ.bpRse0iaJ6d5L0n23k4suRHPVpo3s9oVA815DoYyjgo
+
+{
+  "username": "pepito",
+  "name": "pepo",
+  "password": "3263784235234343244235894",
+  "role": "user"
+}

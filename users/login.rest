@@ -1,0 +1,8 @@
+### Iniciar sesión
+POST http://localhost:3001/api/login
+Content-Type: application/json
+
+{
+  "username": "PHILLIPADMIN",
+  "password": "32637842354235894"
+}
